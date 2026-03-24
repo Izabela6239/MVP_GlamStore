@@ -1,1 +1,1 @@
-# MVP_GlamStore
+GlamStore Manager is a professional desktop application developed using Java 17 and JavaFX, leveraging the Spring Boot 3 framework for automated MySQL database management and component management via Dependency Injection. The architecture strictly follows the MVP (Model-View-Presenter) pattern and SOLID principles, ensuring a clear separation between the passive graphical interface and the business logic, thus facilitating complex CRUD operations, filtering, and synchronized searching between the global product catalog and specific store inventories.
